@@ -1,0 +1,280 @@
+/*
+ * Header Tailwind CSS - Styles spécifiques pour le header ANARA
+ * Force les classes Tailwind pour assurer l'affichage correct sur toutes les pages
+ */
+
+/* Header container */
+header.fixed {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 50 !important;
+    transition: all 500ms !important;
+    background: rgba(hsl(var(--background)), 0.95) !important;
+    backdrop-filter: blur(12px) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+header .container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+
+header .flex {
+    display: flex !important;
+}
+
+header .items-center {
+    align-items: center !important;
+}
+
+header .justify-between {
+    justify-content: space-between !important;
+}
+
+header .h-20 {
+    height: 5rem !important;
+}
+
+/* Logo */
+header .font-display {
+    font-family: "Cormorant Garamond", serif !important;
+}
+
+header .text-2xl {
+    font-size: 1.5rem !important;
+    line-height: 2rem !important;
+}
+
+header .md\:text-3xl {
+    @media (min-width: 768px) {
+        font-size: 1.875rem !important;
+        line-height: 2.25rem !important;
+    }
+}
+
+header .font-semibold {
+    font-weight: 600 !important;
+}
+
+header .tracking-wide {
+    letter-spacing: 0.025em !important;
+}
+
+header .text-foreground {
+    color: hsl(var(--foreground)) !important;
+}
+
+header .text-gold {
+    color: hsl(var(--gold)) !important;
+}
+
+/* Navigation */
+header .hidden {
+    display: none !important;
+}
+
+header .lg\:flex {
+    @media (min-width: 1024px) {
+        display: flex !important;
+    }
+}
+
+header .space-x-8 > * + * {
+    margin-left: 2rem !important;
+}
+
+header .elegant-underline {
+    position: relative !important;
+    text-decoration: none !important;
+}
+
+header .elegant-underline:hover::after,
+header .elegant-underline.text-gold::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: -4px !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 2px !important;
+    background-color: hsl(var(--gold)) !important;
+}
+
+header .font-body {
+    font-family: "DM Sans", sans-serif !important;
+}
+
+header .text-sm {
+    font-size: 0.875rem !important;
+    line-height: 1.25rem !important;
+}
+
+header .tracking-wider {
+    letter-spacing: 0.05em !important;
+}
+
+header .uppercase {
+    text-transform: uppercase !important;
+}
+
+header .text-foreground\/80 {
+    color: rgba(hsl(var(--foreground)), 0.8) !important;
+}
+
+header .hover\:text-foreground:hover {
+    color: hsl(var(--foreground)) !important;
+}
+
+header .transition-colors {
+    transition-property: color !important;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+    transition-duration: 150ms !important;
+}
+
+header .duration-300 {
+    transition-duration: 300ms !important;
+}
+
+/* Icons */
+header .p-2 {
+    padding: 0.5rem !important;
+}
+
+header .w-5 {
+    width: 1.25rem !important;
+}
+
+header .h-5 {
+    height: 1.25rem !important;
+}
+
+header .w-6 {
+    width: 1.5rem !important;
+}
+
+header .h-6 {
+    height: 1.5rem !important;
+}
+
+header .relative {
+    position: relative !important;
+}
+
+header .absolute {
+    position: absolute !important;
+}
+
+header .-top-1 {
+    top: -0.25rem !important;
+}
+
+header .-right-1 {
+    right: -0.25rem !important;
+}
+
+header .w-4 {
+    width: 1rem !important;
+}
+
+header .h-4 {
+    height: 1rem !important;
+}
+
+header .bg-gold {
+    background-color: hsl(var(--gold)) !important;
+}
+
+header .text-earth {
+    color: hsl(var(--earth)) !important;
+}
+
+header .text-xs {
+    font-size: 0.75rem !important;
+    line-height: 1rem !important;
+}
+
+header .rounded-full {
+    border-radius: 9999px !important;
+}
+
+header .font-semibold {
+    font-weight: 600 !important;
+}
+
+/* Responsive */
+header .sm\:block {
+    @media (min-width: 640px) {
+        display: block !important;
+    }
+}
+
+header .lg\:hidden {
+    @media (min-width: 1024px) {
+        display: none !important;
+    }
+}
+
+/* Hover effects */
+header button:hover {
+    background-color: rgba(hsl(var(--foreground)), 0.05) !important;
+}
+
+/* Prevent background scroll when menu open */
+body.menu-open { overflow: hidden !important; }
+
+/* Mobile menu - open state */
+@media (max-width: 1023.98px) {
+  /* Base visible state to allow animation both ways */
+  header nav#main-nav.mobile-visible {
+    display: flex !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    flex-direction: column !important;
+    gap: 0 !important;
+    background: rgba(hsl(var(--background)), 0.98) !important;
+    backdrop-filter: blur(8px) !important;
+    border-top: 1px solid rgba(hsl(var(--border)), 0.6) !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+    opacity: 0 !important;
+    transform: translateY(-8px) !important;
+    transition: opacity 250ms ease, transform 250ms ease !important;
+    pointer-events: none !important;
+  }
+  header nav#main-nav.mobile-visible.mobile-open {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    pointer-events: auto !important;
+  }
+  header nav#main-nav.mobile-visible a {
+    color: hsl(var(--foreground)) !important;
+    padding: 14px 16px !important;
+    display: block !important;
+    border-bottom: 1px solid rgba(hsl(var(--border)), 0.5) !important;
+  }
+  header nav#main-nav.mobile-visible a:last-child {
+    border-bottom: none !important;
+  }
+}
+
+/* Overlay for mobile menu */
+#mobile-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgb(255 255 255 / 89%) !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: opacity 200ms ease, visibility 0s linear 200ms !important;
+  z-index: 40 !important; /* under header (z-50) */
+}
+#mobile-overlay.show {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition-delay: 0s !important;
+}
+
+

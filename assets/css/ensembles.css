@@ -1,0 +1,323 @@
+/*
+ * Ensembles Page Styles
+ * Styles spécifiques à la page des ensembles ANARA
+ */
+
+/* Variables couleurs */
+:root {
+    --anara-gold: #D4A574;
+    --anara-brown: #8B4513;
+    --anara-beige: #F5F1EB;
+    --anara-white: #FFFFFF;
+    --anara-black: #333333;
+    --anara-gray: #666666;
+    --anara-light-gray: #999999;
+    --anara-border: #E5E5E5;
+    --anara-hover: #F8F8F8;
+}
+
+/* Layout général */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: var(--anara-black);
+    background-color: var(--anara-white);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header styles now inherited from main.html classes */
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--anara-beige);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--anara-black);
+    margin: 0 0 24px 0;
+    letter-spacing: -0.5px;
+}
+
+.hero-description {
+    font-size: 16px;
+    color: var(--anara-gray);
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* Products Section */
+.products-section {
+    padding: 40px 0 80px 0;
+}
+
+.products-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--anara-border);
+}
+
+.filters-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.filters-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px solid var(--anara-border);
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--anara-black);
+    transition: all 0.2s ease;
+}
+
+.filters-btn:hover {
+    background-color: var(--anara-hover);
+    border-color: var(--anara-gold);
+}
+
+.products-count {
+    color: var(--anara-gray);
+    font-size: 14px;
+}
+
+.view-options {
+    display: flex;
+    gap: 8px;
+}
+
+.view-btn {
+    background: none;
+    border: 1px solid var(--anara-border);
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: var(--anara-gray);
+    transition: all 0.2s ease;
+}
+
+.view-btn.active,
+.view-btn:hover {
+    background-color: var(--anara-gold);
+    border-color: var(--anara-gold);
+    color: white;
+}
+
+/* Products Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+    background-color: var(--anara-white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background-color: var(--anara-beige);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-badges {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-new {
+    background-color: var(--anara-brown);
+    color: white;
+}
+
+.badge-discount {
+    background-color: var(--anara-gold);
+    color: white;
+}
+
+/* Product Info */
+.product-info {
+    padding: 20px;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--anara-black);
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.stars {
+    display: flex;
+    gap: 2px;
+}
+
+.star {
+    color: #E5E5E5;
+    font-size: 14px;
+}
+
+.star.filled {
+    color: var(--anara-gold);
+}
+
+.rating-count {
+    font-size: 13px;
+    color: var(--anara-light-gray);
+}
+
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price-current {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--anara-black);
+}
+
+.price-original {
+    font-size: 14px;
+    color: var(--anara-light-gray);
+    text-decoration: line-through;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    
+    .nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .nav-link {
+        font-size: 13px;
+    }
+    
+    .hero-title {
+        font-size: 36px;
+    }
+    
+    .hero-description {
+        font-size: 15px;
+        padding: 0 20px;
+    }
+    
+    .products-header {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+    
+    .filters-left {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+    }
+    
+    .container {
+        padding: 0 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        display: none;
+    }
+    
+    .hero-section {
+        padding: 40px 0;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-image {
+        height: 280px;
+    }
+}
